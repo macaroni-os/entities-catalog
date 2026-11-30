@@ -1,0 +1,11 @@
+groups:
+
+  mottainai:
+    password: "x"
+    gshadow:
+      password: "!"
+
+  games:
+    password: "x"
+    gshadow:
+      password: "!"
