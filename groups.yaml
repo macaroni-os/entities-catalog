@@ -6454,6 +6454,12 @@ groups:
     gshadow:
       password: "!"
 
+  warewulf:
+    gid: 550
+    password: x
+    gshadow:
+      password: "!"
+
 
 
   loki:
