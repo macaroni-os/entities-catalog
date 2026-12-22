@@ -6460,6 +6460,20 @@ groups:
     gshadow:
       password: "!"
 
+  wazuh:
+    gid: 551
+    password: x
+    user:
+      uid: 551
+      gid: 551
+      homedir: /var/ossec
+      shell: /sbin/nologin
+      password: x
+    shadow:
+      password: "!"
+    gshadow:
+      password: "!"
+
 
 
   loki:
